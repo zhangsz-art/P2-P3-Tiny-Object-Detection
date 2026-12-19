@@ -1,0 +1,11 @@
+Third-party source notice
+
+The file code/runtime/ultralytics/models/yolo/detect/val.py is an archived
+Ultralytics detection validator used in the Ultralytics 8.4.176 evaluation
+runtime. It includes the project's adjustment to the detection cap based on
+the maximum annotation count per image.
+
+Upstream source: https://github.com/ultralytics/ultralytics
+License: GNU Affero General Public License, version 3 (AGPL-3.0).
+The validator's license header is retained. The full license text for this
+third-party source is included at licenses/Ultralytics-AGPL-3.0.txt.

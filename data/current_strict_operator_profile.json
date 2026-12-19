@@ -1,0 +1,1191 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "torch": "2.5.1+cu124",
+  "seed": 0,
+  "batch": 1,
+  "precision": "FP32 with TF32 disabled",
+  "warmup_forwards": 3,
+  "profiled_forwards": 5,
+  "method": "PyTorch profiler self CUDA time attributed to exact ATen operator keys",
+  "scope": "Operator attribution from profiled runs only. Groups do not reconstruct unprofiled latency.",
+  "operator_groups": {
+    "grid_sampling": [
+      "aten::grid_sampler",
+      "aten::grid_sampler_2d",
+      "aten::grid_sampler_3d",
+      "aten::cudnn_grid_sampler"
+    ],
+    "upsampling": [
+      "aten::upsample_nearest2d",
+      "aten::_upsample_nearest_exact2d",
+      "aten::upsample_bilinear2d",
+      "aten::_upsample_bilinear2d_aa",
+      "aten::upsample_bicubic2d",
+      "aten::_upsample_bicubic2d_aa"
+    ],
+    "pointwise_addition": [
+      "aten::add",
+      "aten::add_",
+      "aten::addcmul",
+      "aten::addcmul_"
+    ],
+    "explicit_tensor_copy": [
+      "aten::copy_",
+      "aten::_to_copy",
+      "aten::clone",
+      "aten::contiguous"
+    ]
+  },
+  "views": [
+    {
+      "model": "E3",
+      "imgsz": 640,
+      "status": "done",
+      "operators": [
+        {
+          "key": "aten::_batch_norm_impl_index",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::_conv_depthwise2d",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 148.43459999999632
+        },
+        {
+          "key": "aten::_convolution",
+          "calls_per_forward": 127.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::_reshape_alias",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::_softmax",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 17.623199999998906
+        },
+        {
+          "key": "aten::_unsafe_view",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::add",
+          "calls_per_forward": 34.0,
+          "self_cuda_us_per_forward": 98.70839999998898
+        },
+        {
+          "key": "aten::add_",
+          "calls_per_forward": 102.0,
+          "self_cuda_us_per_forward": 300.0728000000098
+        },
+        {
+          "key": "aten::as_strided",
+          "calls_per_forward": 135.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::batch_norm",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::bmm",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 42.18359999999702
+        },
+        {
+          "key": "aten::cat",
+          "calls_per_forward": 35.0,
+          "self_cuda_us_per_forward": 263.9739999999905
+        },
+        {
+          "key": "aten::chunk",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::clone",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::contiguous",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::conv2d",
+          "calls_per_forward": 127.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::convolution",
+          "calls_per_forward": 127.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::copy_",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 35.60500000000211
+        },
+        {
+          "key": "aten::cudnn_batch_norm",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 65.3233999999995
+        },
+        {
+          "key": "aten::cudnn_convolution",
+          "calls_per_forward": 115.0,
+          "self_cuda_us_per_forward": 3274.3152000000036
+        },
+        {
+          "key": "aten::div",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 1.1263999999995575
+        },
+        {
+          "key": "aten::empty",
+          "calls_per_forward": 64.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::empty_like",
+          "calls_per_forward": 16.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::expand",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::matmul",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::max_pool2d",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::max_pool2d_with_indices",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 15.985399999997025
+        },
+        {
+          "key": "aten::mul",
+          "calls_per_forward": 13.0,
+          "self_cuda_us_per_forward": 43.48279999999413
+        },
+        {
+          "key": "aten::narrow",
+          "calls_per_forward": 24.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::permute",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::pixel_unshuffle",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::reshape",
+          "calls_per_forward": 111.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::resize_",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::select",
+          "calls_per_forward": 32.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::sigmoid",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 5.317600000005586
+        },
+        {
+          "key": "aten::silu_",
+          "calls_per_forward": 108.0,
+          "self_cuda_us_per_forward": 254.5301999999957
+        },
+        {
+          "key": "aten::slice",
+          "calls_per_forward": 88.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::softmax",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::split",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::split_with_sizes",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::sub",
+          "calls_per_forward": 14.0,
+          "self_cuda_us_per_forward": 51.295200000004385
+        },
+        {
+          "key": "aten::transpose",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::unsqueeze",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::upsample_nearest2d",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 35.84839999999531
+        },
+        {
+          "key": "aten::view",
+          "calls_per_forward": 132.0,
+          "self_cuda_us_per_forward": 0.0
+        }
+      ],
+      "groups": {
+        "grid_sampling": {
+          "calls_per_forward": 0,
+          "self_cuda_us_per_forward": 0
+        },
+        "upsampling": {
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 35.84839999999531
+        },
+        "pointwise_addition": {
+          "calls_per_forward": 136.0,
+          "self_cuda_us_per_forward": 398.78119999999876
+        },
+        "explicit_tensor_copy": {
+          "calls_per_forward": 9.0,
+          "self_cuda_us_per_forward": 35.60500000000211
+        }
+      }
+    },
+    {
+      "model": "E3",
+      "imgsz": 1280,
+      "status": "done",
+      "operators": [
+        {
+          "key": "aten::_batch_norm_impl_index",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::_conv_depthwise2d",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 585.0148000000129
+        },
+        {
+          "key": "aten::_convolution",
+          "calls_per_forward": 127.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::_reshape_alias",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::_softmax",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 252.57620000000097
+        },
+        {
+          "key": "aten::_unsafe_view",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::add",
+          "calls_per_forward": 34.0,
+          "self_cuda_us_per_forward": 666.1310000000063
+        },
+        {
+          "key": "aten::add_",
+          "calls_per_forward": 102.0,
+          "self_cuda_us_per_forward": 781.3025999999612
+        },
+        {
+          "key": "aten::as_strided",
+          "calls_per_forward": 135.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::batch_norm",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::bmm",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 180.97600000000202
+        },
+        {
+          "key": "aten::cat",
+          "calls_per_forward": 35.0,
+          "self_cuda_us_per_forward": 2047.4182000000103
+        },
+        {
+          "key": "aten::chunk",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::clone",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::contiguous",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::conv2d",
+          "calls_per_forward": 127.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::convolution",
+          "calls_per_forward": 127.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::copy_",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 351.08600000000365
+        },
+        {
+          "key": "aten::cudnn_batch_norm",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 270.66179999999815
+        },
+        {
+          "key": "aten::cudnn_convolution",
+          "calls_per_forward": 115.0,
+          "self_cuda_us_per_forward": 7676.326000000027
+        },
+        {
+          "key": "aten::div",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 1.529399999997986
+        },
+        {
+          "key": "aten::empty",
+          "calls_per_forward": 64.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::empty_like",
+          "calls_per_forward": 16.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::expand",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::matmul",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::max_pool2d",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::max_pool2d_with_indices",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 46.68219999999637
+        },
+        {
+          "key": "aten::mul",
+          "calls_per_forward": 13.0,
+          "self_cuda_us_per_forward": 139.13879999999622
+        },
+        {
+          "key": "aten::narrow",
+          "calls_per_forward": 24.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::permute",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::pixel_unshuffle",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::reshape",
+          "calls_per_forward": 111.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::resize_",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::select",
+          "calls_per_forward": 32.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::sigmoid",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 15.460399999997753
+        },
+        {
+          "key": "aten::silu_",
+          "calls_per_forward": 108.0,
+          "self_cuda_us_per_forward": 709.4554000000032
+        },
+        {
+          "key": "aten::slice",
+          "calls_per_forward": 88.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::softmax",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::split",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::split_with_sizes",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::sub",
+          "calls_per_forward": 14.0,
+          "self_cuda_us_per_forward": 400.9110000000049
+        },
+        {
+          "key": "aten::transpose",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::unsqueeze",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::upsample_nearest2d",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 198.1263999999963
+        },
+        {
+          "key": "aten::view",
+          "calls_per_forward": 132.0,
+          "self_cuda_us_per_forward": 0.0
+        }
+      ],
+      "groups": {
+        "grid_sampling": {
+          "calls_per_forward": 0,
+          "self_cuda_us_per_forward": 0
+        },
+        "upsampling": {
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 198.1263999999963
+        },
+        "pointwise_addition": {
+          "calls_per_forward": 136.0,
+          "self_cuda_us_per_forward": 1447.4335999999676
+        },
+        "explicit_tensor_copy": {
+          "calls_per_forward": 9.0,
+          "self_cuda_us_per_forward": 351.08600000000365
+        }
+      }
+    },
+    {
+      "model": "E4",
+      "imgsz": 640,
+      "status": "done",
+      "operators": [
+        {
+          "key": "aten::_adaptive_avg_pool2d",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 4.095600000002742
+        },
+        {
+          "key": "aten::_batch_norm_impl_index",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::_conv_depthwise2d",
+          "calls_per_forward": 13.0,
+          "self_cuda_us_per_forward": 153.01720000000168
+        },
+        {
+          "key": "aten::_convolution",
+          "calls_per_forward": 138.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::_reshape_alias",
+          "calls_per_forward": 13.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::_softmax",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 17.88619999999464
+        },
+        {
+          "key": "aten::_unsafe_view",
+          "calls_per_forward": 8.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::adaptive_avg_pool2d",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::add",
+          "calls_per_forward": 40.0,
+          "self_cuda_us_per_forward": 116.93799999999683
+        },
+        {
+          "key": "aten::add_",
+          "calls_per_forward": 115.0,
+          "self_cuda_us_per_forward": 311.6910000000309
+        },
+        {
+          "key": "aten::addmm",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 4.088800000002448
+        },
+        {
+          "key": "aten::as_strided",
+          "calls_per_forward": 158.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::avg_pool2d",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 4.166199999999662
+        },
+        {
+          "key": "aten::batch_norm",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::bmm",
+          "calls_per_forward": 7.0,
+          "self_cuda_us_per_forward": 61.10620000000745
+        },
+        {
+          "key": "aten::cat",
+          "calls_per_forward": 37.0,
+          "self_cuda_us_per_forward": 256.9809999999892
+        },
+        {
+          "key": "aten::chunk",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::clamp_min",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 2.0154000000024097
+        },
+        {
+          "key": "aten::clone",
+          "calls_per_forward": 7.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::contiguous",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::conv2d",
+          "calls_per_forward": 138.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::convolution",
+          "calls_per_forward": 138.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::copy_",
+          "calls_per_forward": 7.0,
+          "self_cuda_us_per_forward": 39.81579999999476
+        },
+        {
+          "key": "aten::cudnn_batch_norm",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 60.94619999999831
+        },
+        {
+          "key": "aten::cudnn_convolution",
+          "calls_per_forward": 125.0,
+          "self_cuda_us_per_forward": 3213.005800000033
+        },
+        {
+          "key": "aten::div",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 4.018599999990693
+        },
+        {
+          "key": "aten::empty",
+          "calls_per_forward": 79.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::empty_like",
+          "calls_per_forward": 19.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::expand",
+          "calls_per_forward": 16.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::expand_as",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::flatten",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::group_norm",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::linalg_vector_norm",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 4.5819999999999705
+        },
+        {
+          "key": "aten::linear",
+          "calls_per_forward": 5.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::matmul",
+          "calls_per_forward": 7.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::max_pool2d",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::max_pool2d_with_indices",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 14.890600000004998
+        },
+        {
+          "key": "aten::mean",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 3.859200000000783
+        },
+        {
+          "key": "aten::mul",
+          "calls_per_forward": 15.0,
+          "self_cuda_us_per_forward": 45.56939999999095
+        },
+        {
+          "key": "aten::narrow",
+          "calls_per_forward": 24.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::native_group_norm",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 42.784999999991854
+        },
+        {
+          "key": "aten::permute",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::pixel_unshuffle",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::reshape",
+          "calls_per_forward": 135.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::resize_",
+          "calls_per_forward": 14.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::select",
+          "calls_per_forward": 32.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::sigmoid",
+          "calls_per_forward": 5.0,
+          "self_cuda_us_per_forward": 6.0408000000020365
+        },
+        {
+          "key": "aten::silu_",
+          "calls_per_forward": 112.0,
+          "self_cuda_us_per_forward": 245.9482000000162
+        },
+        {
+          "key": "aten::slice",
+          "calls_per_forward": 88.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::softmax",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::split",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::split_with_sizes",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::sub",
+          "calls_per_forward": 14.0,
+          "self_cuda_us_per_forward": 47.75119999999233
+        },
+        {
+          "key": "aten::t",
+          "calls_per_forward": 5.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::to",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::transpose",
+          "calls_per_forward": 13.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::unsqueeze",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::upsample_bilinear2d",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 33.78180000000102
+        },
+        {
+          "key": "aten::upsample_nearest2d",
+          "calls_per_forward": 5.0,
+          "self_cuda_us_per_forward": 34.997799999994456
+        },
+        {
+          "key": "aten::view",
+          "calls_per_forward": 158.0,
+          "self_cuda_us_per_forward": 0.0
+        }
+      ],
+      "groups": {
+        "grid_sampling": {
+          "calls_per_forward": 0,
+          "self_cuda_us_per_forward": 0
+        },
+        "upsampling": {
+          "calls_per_forward": 7.0,
+          "self_cuda_us_per_forward": 68.77959999999547
+        },
+        "pointwise_addition": {
+          "calls_per_forward": 155.0,
+          "self_cuda_us_per_forward": 428.62900000002776
+        },
+        "explicit_tensor_copy": {
+          "calls_per_forward": 18.0,
+          "self_cuda_us_per_forward": 39.81579999999476
+        }
+      }
+    },
+    {
+      "model": "E4",
+      "imgsz": 1280,
+      "status": "done",
+      "operators": [
+        {
+          "key": "aten::_adaptive_avg_pool2d",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 9.163800000000265
+        },
+        {
+          "key": "aten::_batch_norm_impl_index",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::_conv_depthwise2d",
+          "calls_per_forward": 13.0,
+          "self_cuda_us_per_forward": 637.1176000000196
+        },
+        {
+          "key": "aten::_convolution",
+          "calls_per_forward": 138.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::_reshape_alias",
+          "calls_per_forward": 13.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::_softmax",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 247.64300000000185
+        },
+        {
+          "key": "aten::_unsafe_view",
+          "calls_per_forward": 8.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::adaptive_avg_pool2d",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::add",
+          "calls_per_forward": 40.0,
+          "self_cuda_us_per_forward": 778.9830000000104
+        },
+        {
+          "key": "aten::add_",
+          "calls_per_forward": 115.0,
+          "self_cuda_us_per_forward": 852.2298000000264
+        },
+        {
+          "key": "aten::addmm",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 4.383399999998437
+        },
+        {
+          "key": "aten::as_strided",
+          "calls_per_forward": 158.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::avg_pool2d",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 6.072599999999147
+        },
+        {
+          "key": "aten::batch_norm",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::bmm",
+          "calls_per_forward": 7.0,
+          "self_cuda_us_per_forward": 198.71460000000152
+        },
+        {
+          "key": "aten::cat",
+          "calls_per_forward": 37.0,
+          "self_cuda_us_per_forward": 2071.7175999999768
+        },
+        {
+          "key": "aten::chunk",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::clamp_min",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 2.1500000000025468
+        },
+        {
+          "key": "aten::clone",
+          "calls_per_forward": 7.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::contiguous",
+          "calls_per_forward": 4.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::conv2d",
+          "calls_per_forward": 138.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::convolution",
+          "calls_per_forward": 138.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::copy_",
+          "calls_per_forward": 7.0,
+          "self_cuda_us_per_forward": 367.3788000000006
+        },
+        {
+          "key": "aten::cudnn_batch_norm",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 282.901999999997
+        },
+        {
+          "key": "aten::cudnn_convolution",
+          "calls_per_forward": 125.0,
+          "self_cuda_us_per_forward": 8080.637399999998
+        },
+        {
+          "key": "aten::div",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 5.240600000005725
+        },
+        {
+          "key": "aten::empty",
+          "calls_per_forward": 79.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::empty_like",
+          "calls_per_forward": 19.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::expand",
+          "calls_per_forward": 16.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::expand_as",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::flatten",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::group_norm",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::linalg_vector_norm",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 6.278199999999197
+        },
+        {
+          "key": "aten::linear",
+          "calls_per_forward": 5.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::matmul",
+          "calls_per_forward": 7.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::max_pool2d",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::max_pool2d_with_indices",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 46.97679999999782
+        },
+        {
+          "key": "aten::mean",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 9.438799999999537
+        },
+        {
+          "key": "aten::mul",
+          "calls_per_forward": 15.0,
+          "self_cuda_us_per_forward": 149.19820000000408
+        },
+        {
+          "key": "aten::narrow",
+          "calls_per_forward": 24.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::native_group_norm",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 150.7720000000063
+        },
+        {
+          "key": "aten::permute",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::pixel_unshuffle",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::reshape",
+          "calls_per_forward": 135.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::resize_",
+          "calls_per_forward": 14.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::select",
+          "calls_per_forward": 32.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::sigmoid",
+          "calls_per_forward": 5.0,
+          "self_cuda_us_per_forward": 16.874799999995503
+        },
+        {
+          "key": "aten::silu_",
+          "calls_per_forward": 112.0,
+          "self_cuda_us_per_forward": 726.9257999999912
+        },
+        {
+          "key": "aten::slice",
+          "calls_per_forward": 88.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::softmax",
+          "calls_per_forward": 3.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::split",
+          "calls_per_forward": 12.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::split_with_sizes",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::sub",
+          "calls_per_forward": 14.0,
+          "self_cuda_us_per_forward": 400.5511999999996
+        },
+        {
+          "key": "aten::t",
+          "calls_per_forward": 5.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::to",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::transpose",
+          "calls_per_forward": 13.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::unsqueeze",
+          "calls_per_forward": 1.0,
+          "self_cuda_us_per_forward": 0.0
+        },
+        {
+          "key": "aten::upsample_bilinear2d",
+          "calls_per_forward": 2.0,
+          "self_cuda_us_per_forward": 52.435399999999575
+        },
+        {
+          "key": "aten::upsample_nearest2d",
+          "calls_per_forward": 5.0,
+          "self_cuda_us_per_forward": 197.62060000000238
+        },
+        {
+          "key": "aten::view",
+          "calls_per_forward": 158.0,
+          "self_cuda_us_per_forward": 0.0
+        }
+      ],
+      "groups": {
+        "grid_sampling": {
+          "calls_per_forward": 0,
+          "self_cuda_us_per_forward": 0
+        },
+        "upsampling": {
+          "calls_per_forward": 7.0,
+          "self_cuda_us_per_forward": 250.05600000000197
+        },
+        "pointwise_addition": {
+          "calls_per_forward": 155.0,
+          "self_cuda_us_per_forward": 1631.2128000000369
+        },
+        "explicit_tensor_copy": {
+          "calls_per_forward": 18.0,
+          "self_cuda_us_per_forward": 367.3788000000006
+        }
+      }
+    }
+  ]
+}

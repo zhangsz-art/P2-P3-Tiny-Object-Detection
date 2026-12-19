@@ -1,0 +1,40 @@
+{
+  "host": "autodl-container-6d164c9f44-da2ef893",
+  "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+  "python": "3.12.3",
+  "torch": "2.5.1+cu124",
+  "cuda_runtime": "12.4",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "cudnn": 90100,
+  "cudnn_benchmark": false,
+  "cudnn_allow_tf32": false,
+  "matmul_allow_tf32": false,
+  "warmup_iterations": 30,
+  "measured_iterations": 200,
+  "timing_rounds": 3,
+  "warmup_iterations_per_round": 30,
+  "batch_one_forwards_per_round": 200,
+  "batch_one_input_sizes_px": [
+    640,
+    1280
+  ],
+  "batched_forwards_per_round": 100,
+  "batched_input_size_px": 640,
+  "batched_candidates": [
+    8,
+    4,
+    2
+  ],
+  "batch_one_summary": "median and p95 over individually timed forwards across all rounds",
+  "batch_summary": "median of CUDA-event loop throughput over all rounds",
+  "cuda_graph_capture_sessions": 1,
+  "cuda_graph_input_size_px": 640,
+  "cuda_graph_stream_warmup_forwards": 3,
+  "cuda_graph_warmup_replays": 30,
+  "cuda_graph_measured_replays": 200,
+  "cuda_graph_summary": "mean CUDA-event loop time per replay",
+  "timing_scope": "GPU network forward only",
+  "timestamp_epoch": 1795618441.4726627,
+  "gpu_total_memory_GiB": 31.47540283203125,
+  "gpu_compute_capability": "8.9"
+}

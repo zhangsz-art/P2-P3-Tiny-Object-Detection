@@ -1,0 +1,20 @@
+{
+  "split": "VisDrone validation",
+  "original_geometric_box_side_px": [
+    32,
+    64
+  ],
+  "context_crop_multiplier": 2,
+  "minimum_valid_adjacent_pixel_pairs": 64,
+  "tertile_boundaries_gray_levels": [
+    3.5356400204260443,
+    6.8541156490392545
+  ],
+  "ground_truth_by_stratum": {
+    "low": 2997,
+    "middle": 2996,
+    "high": 2997
+  },
+  "ungraded_medium_boxes": 5,
+  "eligible_medium_boxes": 8990
+}

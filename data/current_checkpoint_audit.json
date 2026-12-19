@@ -1,0 +1,258 @@
+{
+  "pretrained_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "ultralytics": "8.4.176",
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "model_sources": {
+    "yolo11s-p2.yaml": "f18ed7505533d52f85b54adf3d03c243c5b45f796f71bf4ecbb8d19ffe535dec",
+    "yolo11s-e2.yaml": "61205c936bf0f16eac096bc4afa291c9b7b3634783517821942d2466f00d729a",
+    "e7_body.py": "07778699c4dcf66fec64eb95cf60ed89a8acc85fc20596833879ec30f705d301",
+    "semantic_phase_context_model.py": "a1fc276e2ebabebf2ff0c29eaa2e97d55289260f1a084f6425d337b59069f5e5"
+  },
+  "runs": [
+    {
+      "model": "E0",
+      "seed": 0,
+      "run": "vd_ms_e0_s0",
+      "checkpoint_sha256": "fe1609e1033734adceceff2a8b02d641ba8f806fb3a5b6936c54762e5d76c95d",
+      "args_sha256": "b1646684125194b1efd31b2f25baa853b617b9a00d17d59fefd1cbd61aef5e80",
+      "best_epoch": 65,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        65
+      ],
+      "selected_fitness": 0.22501
+    },
+    {
+      "model": "E0",
+      "seed": 1,
+      "run": "vd_ms_e0_s1",
+      "checkpoint_sha256": "281ac1b9e59f84362924f04b7f486bd0ff1ad96fd95b3c2da575f52ad8a658d6",
+      "args_sha256": "e24d0910a03c47c1e4a868d25620d9a50f0259268dc412e5e27f6ad91542ae36",
+      "best_epoch": 66,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        66
+      ],
+      "selected_fitness": 0.22254
+    },
+    {
+      "model": "E0",
+      "seed": 2,
+      "run": "vd_ms_e0_s2",
+      "checkpoint_sha256": "be930de6d7e9d77548412c1f3004ec149b5ccefc53ae4717398776a474811cc0",
+      "args_sha256": "67fff54671f50b3721c745baff7e13e97c7b34ff83a0b72b64e34991a5334ebf",
+      "best_epoch": 70,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        70
+      ],
+      "selected_fitness": 0.22586
+    },
+    {
+      "model": "E1",
+      "seed": 0,
+      "run": "vd_ms_e1_s0",
+      "checkpoint_sha256": "90b1e1d4878d1b7a9758be7d289447043239bd1ffe699ef17ea457f20248e5b5",
+      "args_sha256": "586e06381e00409b61ccdc34ee95e682532129b33cd3709a70218fbddd677385",
+      "best_epoch": 68,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        68
+      ],
+      "selected_fitness": 0.23855
+    },
+    {
+      "model": "E1",
+      "seed": 1,
+      "run": "vd_ms_e1_s1",
+      "checkpoint_sha256": "18ea04cd3f2b7e83a41321ae63db408cf478eb726cdba5eb5c2f7a8972baf079",
+      "args_sha256": "21fc24313ca93408fa59a2f1b6796314a6a5105d20c816267de47c8df1bd6ef1",
+      "best_epoch": 70,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        70
+      ],
+      "selected_fitness": 0.23769
+    },
+    {
+      "model": "E1",
+      "seed": 2,
+      "run": "vd_ms_e1_s2",
+      "checkpoint_sha256": "6d695491224b97c2416371527068fd96a597b9e64f904ef1d0acecb08b118206",
+      "args_sha256": "1ea21450fc0b265060ddc90e7a3fead55425d7ce413d392ee7542afa811adaed",
+      "best_epoch": 66,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        66
+      ],
+      "selected_fitness": 0.23799
+    },
+    {
+      "model": "E2",
+      "seed": 0,
+      "run": "vd_ms_e2_s0",
+      "checkpoint_sha256": "b2ccf482fbc5cf85c43eaed748bcc779e7afb165578eabaa99e3daede2a29620",
+      "args_sha256": "b301bf8acc5572ae12d295387f9e1cf97e901ba845d7223f86edb4534b9b730b",
+      "best_epoch": 68,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        68
+      ],
+      "selected_fitness": 0.24753
+    },
+    {
+      "model": "E2",
+      "seed": 1,
+      "run": "vd_ms_e2_s1",
+      "checkpoint_sha256": "fff204c595fb14910b59816247e837223f5ea3e86ee7a917a1b6720c7f0fa1c1",
+      "args_sha256": "b7a48ab7dc45583ff92f68558bab87282de18675d49cf7bdaf453260a2cdc6d3",
+      "best_epoch": 69,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        69
+      ],
+      "selected_fitness": 0.24971
+    },
+    {
+      "model": "E2",
+      "seed": 2,
+      "run": "vd_ms_e2_s2",
+      "checkpoint_sha256": "a4ec8234f699d838e670003e59df9037f97b825e766917fdce34188daba69039",
+      "args_sha256": "c0f4e35c61e3932cdfa05ff669bec0a048268642478bf3f60c1a137eb1ef1d27",
+      "best_epoch": 74,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        74
+      ],
+      "selected_fitness": 0.25029
+    },
+    {
+      "model": "E3",
+      "seed": 0,
+      "run": "vd_ms_e3_s0",
+      "checkpoint_sha256": "9127f1bc03788f00891da7ec8b85b9c1c4438ab40a0686040fe445ebd3b9c0f6",
+      "args_sha256": "14f56f6da93d3801425230b6ef4441c0ae257b9c520253cd4d9ff43ec50dd18f",
+      "best_epoch": 65,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        65
+      ],
+      "selected_fitness": 0.2562
+    },
+    {
+      "model": "E3",
+      "seed": 1,
+      "run": "vd_ms_e3_s1",
+      "checkpoint_sha256": "229dfe3adc50162c55a95ccb12103c7a304811a6ea362ec84f337eee5528de05",
+      "args_sha256": "d3e1fc90d19b90b1fb2b38ee8bbac53ef29a4f6f2ff009ef76f3609e1443c79d",
+      "best_epoch": 59,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        59
+      ],
+      "selected_fitness": 0.25145
+    },
+    {
+      "model": "E3",
+      "seed": 2,
+      "run": "vd_ms_e3_s2",
+      "checkpoint_sha256": "baa64959c53363255df16471c6e01caaeb606a9721855c7f422014adf2f1a0c0",
+      "args_sha256": "081cab63763255c1317acebfedc3c74cbdc518e9d6cd369906d9532db4e8f4f3",
+      "best_epoch": 67,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        67
+      ],
+      "selected_fitness": 0.25668
+    },
+    {
+      "model": "E4",
+      "seed": 0,
+      "run": "vd_ms_sgpca_s0",
+      "checkpoint_sha256": "3c925edde67b6e465019db2d627c068d68ee505f14526524bc71483af14d7dc1",
+      "args_sha256": "10a1547f341a5b44da72a1fb16de61fb05a1b8ef86da0bab40d4016a8fb7ffd9",
+      "best_epoch": 64,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        64
+      ],
+      "selected_fitness": 0.25734
+    },
+    {
+      "model": "E4",
+      "seed": 1,
+      "run": "vd_ms_sgpca_s1",
+      "checkpoint_sha256": "7feffdfca47dc9dcc44edc307afa92ee112542cbab3101b92d3e619a27cbde9b",
+      "args_sha256": "d0dcc6eaad64180148a7c6022959d8ae0b034f9aac7236af71a0d4c5b91878a9",
+      "best_epoch": 50,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        50
+      ],
+      "selected_fitness": 0.25931
+    },
+    {
+      "model": "E4",
+      "seed": 2,
+      "run": "vd_ms_sgpca_s2",
+      "checkpoint_sha256": "68e5e35325617f2141e4c32e4b610d709924594e7d58b55c1f5293331e13d7ab",
+      "args_sha256": "631c906a3a2f446b123a9c9a515616c6f2728ee2d22371161723f96635e39fc6",
+      "best_epoch": 54,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        54
+      ],
+      "selected_fitness": 0.25945
+    },
+    {
+      "model": "YOLOv10s",
+      "seed": 0,
+      "run": "vd_ms_cmp_v10s_s0",
+      "checkpoint_sha256": "307884eca3f72eec9c809ed82417b2fd206a317ffd153ab61fc6684417c4d46e",
+      "args_sha256": "5df05a223c10ec44d239e141d0feaaf812f34ffffd4d8b6e15ab71b6e7499cbd",
+      "best_epoch": 56,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        56
+      ],
+      "selected_fitness": 0.22678
+    },
+    {
+      "model": "YOLOv8s",
+      "seed": 0,
+      "run": "vd_ms_cmp_v8s_s0",
+      "checkpoint_sha256": "4483d8eaea0d2d538aced99e06cf37400d92b4aaa6c17430c6abf762153abc37",
+      "args_sha256": "60bfd0899ebafb67fbf1db8f1aa740311d612e6d0ead39b618b8ef2d7031e3b5",
+      "best_epoch": 64,
+      "epoch_source": "matched stored fitness to rounded training log",
+      "matching_epochs": [
+        64
+      ],
+      "selected_fitness": 0.22495
+    }
+  ],
+  "initialization": [
+    {
+      "shape": [
+        1,
+        3,
+        96,
+        96
+      ],
+      "max_abs_e3_e2": 0.0,
+      "max_abs_e4_e3": 0.0
+    },
+    {
+      "shape": [
+        1,
+        3,
+        96,
+        160
+      ],
+      "max_abs_e3_e2": 0.0,
+      "max_abs_e4_e3": 0.0
+    }
+  ]
+}
